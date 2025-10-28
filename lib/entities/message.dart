@@ -19,6 +19,10 @@ enum MessageType { media, text }
 
 enum MessageSender { bot, human }
 
+// Extensions are useful when you want to add functionality to existing classes without modifying their original source code.
+// They can be used to add convenience methods, utility functions, or any other functionality that can be useful for working with a specific class.
+// In the case of the original code, the MessageExtension extension provides additional properties and methods that are specific to the Message class and its sender property.
+// This allows for more flexibility and extensibility in working with Message objects.
 extension MessageExtension on Message {
   Color get textColor {
     switch (sender) {
